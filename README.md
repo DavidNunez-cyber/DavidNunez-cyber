@@ -8,7 +8,7 @@ Full Stack Junior (Java 2 años) → Preparándome para Ciberseguridad.
 - Ciber: principiante (INCIBE, Kali...)
 
 ## Actual
-- Itinerarios Pre-Cero/INCLUDE GoodJob
+- Itinerarios Cero/Include GoodJob
 - Curso IT/Ciber marzo 2026
 
 
